@@ -10,7 +10,7 @@ manage Plays and Sequences; review outbound Drafts; enrich contact details; and 
 In Claude Code, install it from this repository's marketplace:
 
 ```
-/plugin install meticulate-sales --marketplace SalesArmada/meticulate-plugins
+/plugin install meticulate --marketplace SalesArmada/meticulate-plugins
 ```
 
 Then sign in with your Meticulate account when Claude asks you to connect. You need an active
