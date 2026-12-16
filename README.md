@@ -1,8 +1,22 @@
-# Meticulate Codex Plugin
+# Meticulate plugins
 
-This repo contains a Codex marketplace with one plugin: Meticulate. The plugin bundles Meticulate company-intelligence skills with the existing Meticulate app connector.
+Meticulate's plugins for Claude and Codex.
 
-## Structure
+## Claude
+
+`plugins/meticulate-claude` is the Meticulate plugin for Claude: it adds Meticulate's remote MCP server
+(`https://brain.meticulate.ai/new-mcp/mcp`, OAuth sign-in with your Meticulate account) and contains no code.
+`.claude-plugin/marketplace.json` lists it, so Claude Code can install it from this repo:
+
+```
+/plugin install meticulate --marketplace SalesArmada/meticulate-plugins
+```
+
+## Codex
+
+This repo also contains a Codex marketplace with one plugin: Meticulate. The plugin bundles Meticulate company-intelligence skills with the existing Meticulate app connector.
+
+### Structure
 
 - `.agents/plugins/marketplace.json` exposes the plugin to Codex.
 - `plugins/meticulate/.codex-plugin/plugin.json` is the plugin manifest.
@@ -10,7 +24,7 @@ This repo contains a Codex marketplace with one plugin: Meticulate. The plugin b
 - `plugins/meticulate/skills/` contains task-focused Codex skills.
 - `plugins/meticulate/assets/` contains Meticulate brand assets used by the manifest.
 
-## Local Testing
+### Local Testing
 
 From this repo, add the marketplace to Codex:
 

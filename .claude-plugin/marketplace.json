@@ -1,0 +1,15 @@
+{
+  "name": "meticulate",
+  "description": "Meticulate's plugins for Claude.",
+  "owner": {
+    "name": "Sales Armada, Inc.",
+    "url": "https://meticulate.ai"
+  },
+  "plugins": [
+    {
+      "name": "meticulate",
+      "source": "./plugins/meticulate-claude",
+      "description": "Meticulate's B2B sales platform in Claude: companies, people, industrial sites, lists, Plays, Sequences, Drafts and sending activity."
+    }
+  ]
+}

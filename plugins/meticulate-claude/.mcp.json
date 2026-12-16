@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meticulate": {
+      "type": "http",
+      "url": "https://brain.meticulate.ai/new-mcp/mcp"
+    }
+  }
+}
