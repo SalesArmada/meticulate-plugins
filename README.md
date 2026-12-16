@@ -9,7 +9,7 @@ Meticulate's plugins for Claude and Codex.
 `.claude-plugin/marketplace.json` lists it, so Claude Code can install it from this repo:
 
 ```
-/plugin install meticulate --marketplace SalesArmada/meticulate-plugins
+/plugin install meticulate-sales --marketplace SalesArmada/meticulate-plugins
 ```
 
 ## Codex

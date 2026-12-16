@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "meticulate",
+      "name": "meticulate-sales",
       "source": "./plugins/meticulate-claude",
       "description": "Meticulate's B2B sales platform in Claude: companies, people, industrial sites, lists, Plays, Sequences, Drafts and sending activity."
     }

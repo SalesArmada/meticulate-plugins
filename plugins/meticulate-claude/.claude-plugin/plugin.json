@@ -1,14 +1,24 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
-  "name": "meticulate",
+  "name": "meticulate-sales",
   "displayName": "Meticulate",
   "version": "1.0.0",
   "description": "Meticulate's B2B sales platform in Claude: find companies, people and industrial sites, organize lists and Audiences, manage Plays and Sequences, review outbound Drafts, enrich contact details and check sending activity.",
-  "author": { "name": "Sales Armada, Inc.", "url": "https://meticulate.ai" },
+  "author": {
+    "name": "Sales Armada, Inc.",
+    "url": "https://meticulate.ai"
+  },
   "homepage": "https://meticulate.ai",
   "license": "MIT",
-  "keywords": ["sales", "prospecting", "b2b", "crm", "outbound", "industrial"],
-  "icon": "./assets/meticulate.png",
+  "keywords": [
+    "sales",
+    "prospecting",
+    "b2b",
+    "crm",
+    "outbound",
+    "industrial"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://meticulate.ai",
   "privacyPolicyUrl": "https://meticulate.ai/privacy",
   "termsOfServiceUrl": "https://meticulate.ai/terms"
