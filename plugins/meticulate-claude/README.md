@@ -34,6 +34,14 @@ The plugin contains no code and stores nothing on your machine. Requests go to M
 OAuth as you, and are handled under Meticulate's privacy policy: https://meticulate.ai/privacy. Data you ask for is
 read from your Meticulate workspace; changes you ask for are made there, as they would be in the app.
 
+## Data sources and opt-outs
+
+Meticulate's company and business-contact data (names, job titles, work emails and phone numbers) comes from public
+sources and third-party data providers. We process it on the basis of legitimate interests in business-to-business
+prospecting (GDPR Art. 6(1)(f)). Requests about personal data, including removal, can be sent to info@meticulate.ai.
+For outreach sent through Meticulate, a recipient who replies asking to stop, for themselves or their whole company, is
+automatically excluded from further outreach, and workspaces can add an unsubscribe link to every email.
+
 ## Support
 
 https://meticulate.ai
